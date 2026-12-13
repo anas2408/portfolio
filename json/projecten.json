@@ -1,51 +1,49 @@
-{
-    "projecten" : [
+[
         {
             "titel" : "Project 1",
-            "samenvatting" : "",
+            "samenvatting" : "Samenvatting van Project 1",
             "afbeelding" : "",
             "alt" : "",
-            "url" : ""
+            "link" : "project1.html"
         },
     
         {
             "titel" : "Project 2",
-            "samenvatting" : "",
+            "samenvatting" : "Samenvatting van Project 2",
             "afbeelding" : "",
             "alt" : "",
-            "url" : ""
-        }
+            "link" : "project2.html"
+        },
 
         {
             "titel" : "Project 3",
-            "samenvatting" : "",
+            "samenvatting" : "Samenvatting van Project 3",
             "afbeelding" : "",
             "alt" : "",
-            "url" : ""
-        }
+            "link" : "project3.html"
+        },
 
         {
             "titel" : "Project 4",
-            "samenvatting" : "",
+            "samenvatting" : "Samenvatting van Project 4",
             "afbeelding" : "",
             "alt" : "",
-            "url" : ""
-        }
+            "link" : "project4.html"
+        },
 
         {
             "titel" : "Project 5",
-            "samenvatting" : "",
+            "samenvatting" : "Samenvatting van Project 5",
             "afbeelding" : "",
             "alt" : "",
-            "url" : ""
-        }
+            "link" : "project5.html"
+        },
 
         {
             "titel" : "Project 6",
-            "samenvatting" : "",
+            "samenvatting" : "Samenvatting van Project 6",
             "afbeelding" : "",
             "alt" : "",
-            "url" : ""
+            "link" : "project6.html"
         }
-    ]
-}
+]
